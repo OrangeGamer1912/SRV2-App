@@ -55,3 +55,5 @@ To start again from nothing on Windows, uninstall Wrought, delete `%APPDATA%\Wro
 ## For AI agents
 
 If an AI is helping you, point it at INSTALL_FOR_AGENTS.md in this repository. It must not ask for or repeat your install file, token, join link or pairing code.
+
+Built with help from [Wrought-AI](https://github.com/Wrought-AI).
